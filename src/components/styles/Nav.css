@@ -1,0 +1,225 @@
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.site-nav.scrolled {
+  background: rgba(243, 240, 233, 0.86);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(18, 17, 16, 0.1);
+}
+
+.site-nav nav {
+  max-width: var(--max);
+  margin: 0 auto;
+  height: var(--nav-h);
+  padding: 0 var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.brand b {
+  font-weight: 500;
+  font-size: 21px;
+  font-style: italic;
+}
+
+.hanko {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--cobalt);
+  color: var(--paper);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-jp);
+  font-weight: 900;
+  font-size: 16px;
+  transform: rotate(-8deg);
+  box-shadow: inset 0 0 0 3px var(--cobalt), inset 0 0 0 5px var(--paper);
+  transition: transform 0.4s var(--ease);
+}
+
+.brand:hover .hanko {
+  transform: rotate(8deg) scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 34px);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 6px 0;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: -6px;
+  right: -6px;
+  bottom: -6px;
+  height: 10px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'><path d='M2 6 C 20 1, 35 9, 52 5 S 85 2, 98 6' fill='none' stroke='%232440C9' stroke-width='2.6' stroke-linecap='round'/></svg>")
+    center / 100% 100% no-repeat;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.4s var(--ease);
+}
+
+.nav-links a:hover::after,
+.nav-links a.on::after {
+  clip-path: inset(0 0 0 0);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lang-btn {
+  display: flex;
+  gap: 5px;
+  border: 1.5px solid var(--ink);
+  border-radius: 30px;
+  padding: 7px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.lang-btn span {
+  opacity: 0.45;
+}
+
+.lang-btn span.cur {
+  opacity: 1;
+}
+
+.cart-icon-btn {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.cart-icon-btn:hover {
+  background: rgba(18, 17, 16, 0.06);
+}
+
+.cart-count {
+  position: absolute;
+  top: 4px;
+  right: 2px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border-radius: 10px;
+  background: var(--lemon);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.nav-menu-btn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (max-width: 960px) {
+  :root {
+    --nav-h: 68px;
+  }
+
+  .brand b {
+    font-size: 19px;
+  }
+
+  .hanko {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+
+  .nav-menu-btn {
+    display: grid;
+  }
+
+  .lang-btn {
+    padding: 6px 10px;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 16px var(--gutter) 28px;
+    background: var(--paper);
+    box-shadow: 0 20px 30px -20px rgba(18, 17, 16, 0.4);
+    font-family: var(--font-serif);
+    font-size: 34px;
+    letter-spacing: -0.02em;
+    transform: translateY(-12px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, transform 0.3s var(--ease), visibility 0.25s;
+  }
+
+  .nav-links.open {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links a {
+    padding: 6px 0;
+  }
+
+  .nav-links a::after {
+    bottom: 0;
+  }
+
+  .site-nav.menu-open {
+    background: var(--paper);
+  }
+}
+
+@media (max-width: 420px) {
+  .brand b {
+    display: none;
+  }
+}

@@ -3,6 +3,7 @@ import { useCart } from '../context/CartContext';
 import { useLanguage } from '../context/LanguageContext';
 import imageMap from '../utils/imageMap';
 import useDialog from '../hooks/useDialog';
+import './styles/Cart.css';
 
 const Cart = () => {
   const { t } = useLanguage();
@@ -140,7 +141,7 @@ const Cart = () => {
                 <span>${cartTotal.toFixed(2)}</span>
               </div>
               <button 
-                className="cart-checkout-btn" 
+                className="btn lemon cart-checkout-btn" 
                 onClick={handleCheckout}
                 disabled={isLoading}
               >

@@ -22,7 +22,7 @@ import manwithbath from "../images/manwithbath.jpg";
 import starcast from "../images/starcast.png";
 import defaux from "../images/defaux.png";
 import summit from "../images/summit-app-icon.png";
-import fishtote from "../images/fishtote.JPG";
+import astrowave from "../images/astrowavebeige.jpg";
 
 const imageMap = {
   oilwomanwithumbrella,
@@ -44,7 +44,7 @@ const imageMap = {
   starcast,
   defaux,
   summit,
-  fishtote,
+  astrowave,
 };
 
 export default imageMap;

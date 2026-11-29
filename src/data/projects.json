@@ -1,5 +1,29 @@
 [
   {
+    "id": "skillspark",
+    "name": "SkillSpark",
+    "nameJp": "SkillSpark",
+    "image": null,
+    "org": "Generate Product Development",
+    "orgJp": "Generate Product Development",
+    "role": "Full-Stack Developer",
+    "roleJp": "フルスタック開発者",
+    "date": "January 2026 - May 2026",
+    "dateJp": "2026年1月 - 2026年5月",
+    "year": "2026",
+    "problem": "Families in Southeast Asia had no simple way to find and book extracurricular classes for their kids.",
+    "problemJp": "東南アジアの家庭には、子どもの習い事を探して予約できる簡単な手段がありませんでした。",
+    "solution": "Built the web and iOS apps that connect families with class providers, working on full-stack development with a cross-functional product team at Generate.",
+    "solutionJp": "Generateの職種横断チームでフルスタック開発を担当し、家庭と教室運営者をつなぐWebアプリとiOSアプリを構築しました。",
+    "skills": [
+      "React",
+      "React Native",
+      "Figma"
+    ],
+    "shortDesc": "Web and iOS app connecting families with extracurricular classes.",
+    "shortDescJp": "家庭と習い事をつなぐWeb・iOSアプリ。"
+  },
+  {
     "id": "starcast",
     "name": "Starcast",
     "nameJp": "スターキャスト",
@@ -19,7 +43,8 @@
       "API Integration"
     ],
     "shortDesc": "Android app for stargazing conditions & astronomical observation planning.",
-    "shortDescJp": "天体観測条件と計画のためのAndroidアプリ。"
+    "shortDescJp": "天体観測条件と計画のためのAndroidアプリ。",
+    "year": "2025"
   },
   {
     "id": "defaux",
@@ -42,7 +67,8 @@
       "Ethereum"
     ],
     "shortDesc": "Blockchain-based AI image verification platform.",
-    "shortDescJp": "ブロックチェーンベースのAI画像検証プラットフォーム。"
+    "shortDescJp": "ブロックチェーンベースのAI画像検証プラットフォーム。",
+    "year": "2025"
   },
   {
     "id": "summit",
@@ -65,29 +91,34 @@
       "Node.js"
     ],
     "shortDesc": "Student debt visualization app with AI chatbot.",
-    "shortDescJp": "AIチャットボット付き学生ローン可視化アプリ。"
+    "shortDescJp": "AIチャットボット付き学生ローン可視化アプリ。",
+    "year": "2025"
   },
   {
-    "id": "mac",
-    "name": "Multimedia Art Club",
-    "nameJp": "マルチメディアアートクラブ",
-    "image": "fishtote",
-    "role": "Co-President & Founder",
-    "roleJp": "共同会長・創設者",
-    "date": "2023 - Present",
-    "dateJp": "2023年 - 現在",
-    "problem": "Students lacked a creative community to explore different artistic mediums and connect with like-minded individuals.",
-    "problemJp": "学生には、さまざまな芸術媒体を探求し、同じ志を持つ人々とつながる創造的なコミュニティがありませんでした。",
-    "solution": "Founded and led a club where members explore various mediums. Planned events including totebag paintings, Bob Ross tutorials, charcoal, and spray paint sessions. Managed $1,200 annual budget with 20-30 average attendance per event.",
-    "solutionJp": "メンバーがさまざまな媒体を探求するクラブを設立・主導。トートバッグペイント、ボブ・ロスチュートリアル、木炭画、スプレーペイントセッションなどのイベントを企画。年間予算1,200ドルを管理し、イベントごとの平均参加者数20-30人。",
+    "id": "astrowave",
+    "name": "Astrowave",
+    "nameJp": "アストロウェーブ",
+    "image": "astrowave",
+    "role": "CEO & Founder",
+    "roleJp": "CEO・創業者",
+    "date": "2022 - 2023",
+    "dateJp": "2022年 - 2023年",
+    "problem": "Broken surfboards end up in landfills, contributing to environmental waste in coastal communities.",
+    "problemJp": "壊れたサーフボードが埋立地に捨てられ、沿岸地域の環境廃棄物に貢献していました。",
+    "solution": "Founded a renewable jewelry company that upcycles broken surfboards into unique accessories using D-Limonene solvent. Received and repaid investment from STIHL. Created handwoven bracelets with quality packaging.",
+    "solutionJp": "D-リモネン溶剤を使用して壊れたサーフボードをユニークなアクセサリーにアップサイクルする再生可能なジュエリー会社を設立。STIHLから投資を受け、返済完了。高品質パッケージの手編みブレスレットを制作。",
     "skills": [
-      "Event Planning",
-      "Financial Management",
-      "Oil Painting",
-      "Acrylic",
-      "Leadership"
+      "Product Management",
+      "Pitching",
+      "Organic Chemistry",
+      "Excel",
+      "Business Development"
     ],
-    "shortDesc": "Art club for exploring creative mediums.",
-    "shortDescJp": "創造的な媒体を探求するアートクラブ。"
+    "shortDesc": "Eco-friendly jewelry from recycled surfboards.",
+    "shortDescJp": "リサイクルサーフボードからのエコジュエリー。",
+    "link": "https://docs.google.com/presentation/d/1xCezcRiJelyxnovzaO_5F_CNAwmGXOmL6ayBbI7RzFM/edit?usp=sharing",
+    "linkText": "View STIHL Pitch",
+    "linkTextJp": "STIHLピッチを見る",
+    "year": "2022"
   }
 ]

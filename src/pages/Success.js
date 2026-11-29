@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
+import './styles/pages.css';
 import { useCart } from '../context/CartContext';
 
 const Success = () => {
@@ -55,10 +56,10 @@ const Success = () => {
               {t('Your order has been confirmed and will be shipped soon.', 'ご注文が確認されました。まもなく発送されます。')}
             </p>
             <div className="success-actions">
-              <Link to="/shop" className="success-btn primary">
+              <Link to="/shop" className="btn">
                 {t('Continue Shopping', 'ショッピングを続ける')}
               </Link>
-              <Link to="/" className="success-btn secondary">
+              <Link to="/" className="btn ghost">
                 {t('Back to Home', 'ホームに戻る')}
               </Link>
             </div>
@@ -72,7 +73,7 @@ const Success = () => {
             <p className="success-message">
               {t('Your payment is being processed. You will receive a confirmation email shortly.', '支払いを処理中です。まもなく確認メールをお送りします。')}
             </p>
-            <Link to="/" className="success-btn secondary">
+            <Link to="/" className="btn ghost">
               {t('Back to Home', 'ホームに戻る')}
             </Link>
           </div>
@@ -86,10 +87,10 @@ const Success = () => {
               {t('We couldn\'t verify your order. Please contact support if you were charged.', '注文を確認できませんでした。料金が請求された場合はサポートにお問い合わせください。')}
             </p>
             <div className="success-actions">
-              <a href="mailto:jojister5@gmail.com" className="success-btn primary">
+              <a href="mailto:jojister5@gmail.com" className="btn">
                 {t('Contact Support', 'サポートに連絡')}
               </a>
-              <Link to="/shop" className="success-btn secondary">
+              <Link to="/shop" className="btn ghost">
                 {t('Back to Shop', 'ショップに戻る')}
               </Link>
             </div>
