@@ -1,0 +1,299 @@
+.wall {
+  position: relative;
+  margin-top: clamp(40px, 6vw, 80px);
+  background: var(--gallery);
+  color: var(--paper);
+  clip-path: polygon(0 clamp(14px, 3vw, 40px), 18% 0, 46% clamp(10px, 2.5vw, 34px), 73% 6px, 100% clamp(14px, 3vw, 40px),
+      100% calc(100% - clamp(14px, 3vw, 40px)), 78% 100%, 50% calc(100% - clamp(10px, 2.5vw, 34px)), 24% 100%, 0 calc(100% - clamp(14px, 3vw, 40px)));
+}
+
+.wall-page {
+  margin-top: 0;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), 78% 100%, 50% calc(100% - 34px), 24% 100%, 0 calc(100% - 40px));
+}
+
+.wall-inner {
+  position: relative;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(90px, 10vw, 130px) var(--gutter) clamp(80px, 9vw, 120px);
+}
+
+.wall-page .wall-inner {
+  padding-top: calc(var(--nav-h) + 40px);
+}
+
+.wall .sec-title h2,
+.wall .sec-title h1 {
+  font-size: clamp(54px, 9.2vw, 132px);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+}
+
+.wall .sec-title em {
+  font-weight: 800;
+  color: var(--lemon);
+}
+
+.wall-filters .chip {
+  color: var(--paper);
+}
+
+.wall-filters .chip[aria-pressed="true"] {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--gallery);
+}
+
+/* salon hang: real flex columns (CSS multi-column clipped the last pieces in Safari) */
+.salon {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(28px, 4vw, 56px);
+  margin-top: clamp(30px, 4vw, 50px);
+}
+
+.salon-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.salon-col:nth-child(2) {
+  padding-top: clamp(30px, 5vw, 80px); /* stagger the middle column like a hung wall */
+}
+
+.piece {
+  margin: 0 0 clamp(34px, 4vw, 56px);
+  width: var(--w, 100%);
+  transform: rotate(var(--rot, 0deg));
+}
+
+.piece:nth-child(even) {
+  margin-left: auto;
+}
+
+.piece:last-child {
+  margin-bottom: 0;
+}
+
+.piece-art {
+  position: relative;
+  display: block;
+  width: 100%;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.35s var(--ease), box-shadow 0.35s;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.25), 0 30px 50px -18px rgba(0, 0, 0, 0.65);
+  will-change: transform;
+}
+
+.piece-art:hover {
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.25), 0 44px 60px -20px rgba(0, 0, 0, 0.8);
+}
+
+.piece-art img {
+  width: 100%;
+  height: auto;
+}
+
+.piece.frame .piece-art {
+  border: 12px solid #2b2b2b;
+  outline: 2px solid var(--lemon);
+  outline-offset: -14px;
+}
+
+.piece.mat .piece-art {
+  background: var(--white);
+  padding: clamp(14px, 2vw, 26px);
+}
+
+.glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.22), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.piece-art:hover .glare {
+  opacity: 1;
+}
+
+.museum-label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 16px;
+  padding: 10px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.5);
+  transform: rotate(calc(var(--rot, 0deg) * -1.5));
+}
+
+.museum-label b {
+  font-weight: 600;
+  font-size: 17px;
+  font-style: italic;
+}
+
+.museum-label .mono {
+  font-size: 11px;
+  color: var(--ink-soft);
+}
+
+.museum-label .price {
+  color: var(--cobalt);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.museum-label .price:hover {
+  text-decoration: underline;
+}
+
+.sticker {
+  position: relative;
+  display: block;
+  margin: clamp(10px, 2vw, 24px) clamp(0px, 2vw, 30px) 0 auto;
+  width: clamp(150px, 15vw, 210px);
+  aspect-ratio: 1;
+  transform: rotate(12deg);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.4s var(--ease);
+}
+
+.sticker:hover {
+  transform: rotate(0deg) scale(1.06);
+}
+
+.sticker svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sticker-text {
+  position: absolute;
+  inset: 22%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(19px, 1.8vw, 26px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.sticker-text small {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+
+@media (max-width: 560px) {
+  .salon {
+    gap: 16px;
+  }
+
+  .salon-col:nth-child(2) {
+    padding-top: 40px;
+  }
+
+  .piece {
+    width: 100%;
+  }
+
+  .piece.frame .piece-art {
+    border-width: 7px;
+    outline-offset: -9px;
+  }
+
+  .museum-label {
+    padding: 8px 10px;
+  }
+
+  .museum-label b {
+    font-size: 15px;
+  }
+
+  .sticker {
+    margin: 10px auto 0;
+  }
+}
+
+/* ---------- lightbox ---------- */
+.lightbox {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  background: var(--gallery);
+  color: var(--paper);
+}
+
+.lightbox-image {
+  background: #0d0d0d;
+  display: grid;
+  place-items: center;
+  padding: clamp(16px, 3vw, 36px);
+}
+
+.lightbox-image img {
+  max-height: 78vh;
+  width: auto;
+  box-shadow: 0 30px 50px -20px rgba(0, 0, 0, 0.8);
+}
+
+.lightbox-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: clamp(24px, 4vw, 44px);
+}
+
+.lightbox-info .mono {
+  color: var(--lemon);
+}
+
+.lightbox-info h2 {
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.lightbox-info p {
+  color: rgba(243, 240, 233, 0.75);
+  font-size: 18px;
+}
+
+.lightbox-info .btn {
+  align-self: flex-start;
+  background: var(--lemon);
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--cobalt);
+}
+
+.lightbox .modal-close {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
+  .lightbox {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-image img {
+    max-height: 56vh;
+  }
+}

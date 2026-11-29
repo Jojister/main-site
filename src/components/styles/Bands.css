@@ -1,0 +1,62 @@
+.bands {
+  position: relative;
+  height: clamp(150px, 16vw, 230px);
+  overflow: hidden;
+  margin-top: clamp(0px, 1vw, 10px);
+}
+
+.band {
+  position: absolute;
+  left: -60px;
+  right: -60px;
+  white-space: nowrap;
+  overflow: hidden;
+  padding: clamp(10px, 1.3vw, 18px) 0;
+  font-size: clamp(26px, 3.1vw, 44px);
+  letter-spacing: -0.01em;
+}
+
+.band-track {
+  display: inline-flex;
+  animation: band-slide 36s linear infinite;
+}
+
+.band-track > span {
+  padding-right: 0;
+}
+
+.band-mark {
+  display: inline-block;
+  margin: 0 0.6em;
+  font-size: 0.7em;
+  vertical-align: middle;
+}
+
+.band-dark {
+  top: 28%;
+  background: var(--gallery);
+  color: var(--lemon);
+  font-style: italic;
+  transform: rotate(2.5deg);
+}
+
+.band-dark .band-track {
+  animation-direction: reverse;
+  animation-duration: 44s;
+}
+
+.band-cobalt {
+  top: 18%;
+  z-index: 2;
+  background: var(--cobalt);
+  color: var(--paper);
+  font-weight: 800;
+  transform: rotate(-3.5deg);
+  box-shadow: 0 14px 30px -12px rgba(18, 17, 16, 0.45);
+}
+
+@keyframes band-slide {
+  to {
+    transform: translateX(-50%);
+  }
+}

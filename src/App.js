@@ -3,33 +3,34 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import { CartProvider } from './context/CartContext';
 
-// Components
 import Nav from './components/Nav';
 import Cart from './components/Cart';
 import Home from './components/Home';
+import Bands from './components/Bands';
 import About from './components/About';
+import Experience from './components/Experience';
 import Project from './components/Project';
+import StudioWall from './components/StudioWall';
 import Contact from './components/Contact';
-import Portfolio from './pages/Portfolio';
-import Shop from './pages/Shop';
-import Success from './pages/Success';
 import Footer from './components/Footer';
 import ScrollToHash from './components/ScrollToHash';
+import Shop from './pages/Shop';
+import Success from './pages/Success';
+import NotFound from './pages/NotFound';
 
-// Styles
-import './style/App.css';
+import './style/base.css';
 
-// Main Page Component (combines Home, About, Projects, Contact)
-const MainPage = () => {
-  return (
-    <>
-      <Home />
-      <About />
-      <Project />
-      <Contact />
-    </>
-  );
-};
+const MainPage = () => (
+  <>
+    <Home />
+    <Bands />
+    <About />
+    <Experience />
+    <Project />
+    <StudioWall />
+    <Contact />
+  </>
+);
 
 function App() {
   return (
@@ -40,14 +41,16 @@ function App() {
           <div className="App">
             <Nav />
             <Cart />
-            
-            <Routes>
-              <Route path="/" element={<MainPage />} />
-              <Route path="/portfolio" element={<Portfolio />} />
-              <Route path="/shop" element={<Shop />} />
-              <Route path="/success" element={<Success />} />
-            </Routes>
-            
+            <main>
+              <Routes>
+                <Route path="/" element={<MainPage />} />
+                <Route path="/studio" element={<StudioWall standalone />} />
+                <Route path="/portfolio" element={<StudioWall standalone />} />
+                <Route path="/shop" element={<Shop />} />
+                <Route path="/success" element={<Success />} />
+                <Route path="*" element={<NotFound />} />
+              </Routes>
+            </main>
             <Footer />
           </div>
         </Router>

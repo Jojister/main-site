@@ -1,0 +1,39 @@
+[
+  {
+    "id": "philips",
+    "company": "Philips",
+    "current": true,
+    "role": "Software Engineering Co-op",
+    "roleJp": "ソフトウェアエンジニアリング・コープ",
+    "place": "Cambridge, MA",
+    "placeJp": "マサチューセッツ州ケンブリッジ",
+    "dates": "Jun 2026 → present",
+    "datesJp": "2026年6月 → 現在",
+    "summary": "Building CareAssist, a mobile app that sends patient vitals and alarms to nurses. Shipped caregiver screens on iOS and Android and hardened the app against runtime hooking. Also automated its SBOMs for FDA cybersecurity submissions.",
+    "summaryJp": "患者のバイタルとアラームを看護師に届けるモバイルアプリ「CareAssist」を開発。iOSとAndroidで介護者向け画面をリリースし、実行時フッキングへの対策でアプリを強化。FDAのサイバーセキュリティ申請に向けたSBOMの自動化も担当。"
+  },
+  {
+    "id": "datapilot",
+    "company": "Datapilot",
+    "role": "Software Developer Co-op",
+    "roleJp": "ソフトウェア開発者・コープ",
+    "place": "Irvine, CA",
+    "placeJp": "カリフォルニア州アーバイン",
+    "dates": "Aug → Dec 2025",
+    "datesJp": "2025年8月 → 12月",
+    "summary": "Built forensic parsers for iOS and Android app data in C# on .NET 8, cutting production issues by 10%, and a RAG pipeline over product docs for first-line support.",
+    "summaryJp": "C#（.NET 8）でiOS・Androidアプリデータのフォレンジック用パーサーを開発し、本番環境の問題を10%削減。製品ドキュメントを使った一次サポート用のRAGパイプラインも構築。"
+  },
+  {
+    "id": "unsw",
+    "company": "UNSW Sydney",
+    "role": "Systems Security Research",
+    "roleJp": "システムセキュリティ研究",
+    "place": "Sydney",
+    "placeJp": "シドニー",
+    "dates": "May → Jun 2025",
+    "datesJp": "2025年5月 → 6月",
+    "summary": "Stateful packet filtering on the formally verified seL4 microkernel (LionsOS), plus TCP teardown that closes a table-exhaustion DoS vector.",
+    "summaryJp": "形式検証済みマイクロカーネルseL4（LionsOS）上でステートフル・パケットフィルタリングを実装し、テーブル枯渇によるDoSを防ぐTCP切断処理を追加。"
+  }
+]
